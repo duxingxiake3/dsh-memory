@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="mem-icon-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8def"/>
+      <stop offset="1" stop-color="#2f6fb5"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 5.2c-5.9 0-10.4 4.1-10.4 9.9 0 3.1 1.5 5.6 3.5 7.2v4.2c0 1.2.9 2.1 2.1 2.1h1.9v-4.3h3.4v4.3h1.9c1.2 0 2.1-.9 2.1-2.1v-4.2c2.9-1.5 4.2-4.2 4.2-7.2 0-5.8-4.6-9.9-10.4-9.9z" fill="url(#mem-icon-body)"/>
+  <path d="M13.2 20.4v4.6" stroke="#eaf1fa" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+  <circle cx="14.6" cy="12.6" r="1.9" fill="#eaf1fa"/>
+  <circle cx="22.1" cy="15.4" r="1.9" fill="#eaf1fa"/>
+  <circle cx="18.4" cy="19.6" r="1.9" fill="#eaf1fa"/>
+  <path d="M15.3 13.9l5.4 1.1M21.2 16.7l-1.9 1.7M16.2 14.3l1.5 3.8" stroke="#eaf1fa" stroke-width="1.1" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="27.4" cy="10.2" r="2.6" fill="#2bb3a3"/>
+  <circle cx="27.4" cy="10.2" r="1" fill="#f4fbf9"/>
+</svg>

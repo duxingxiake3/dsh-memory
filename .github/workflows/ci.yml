@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests (memory model, collection, rendering, AI brief)
+        run: node tests/test-memory.mjs
+      - name: Locale dictionaries and display metadata
+        run: node scripts/check-locales.mjs
+      - name: JavaScript syntax
+        run: |
+          for file in dsh-memory/index.js dsh-memory/client.js dsh-memory/lib/*.js; do
+            node --check "$file"
+          done
+      - name: Bundle manifest
+        run: |
+          node -e "const p=require('./dsh-memory/package.json'); if(!p.dsh||!p.dsh.bundle||!p.dsh.bundle.patch) { console.error('missing dsh.bundle.patch'); process.exit(1) }"

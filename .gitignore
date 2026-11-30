@@ -1,0 +1,15 @@
+# Development-only files
+.dev/
+node_modules/
+pnpm-lock.yaml
+
+# Runtime memory data must never be committed
+memory.json
+memory.json.bak
+memory.json.corrupt-*
+memory/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

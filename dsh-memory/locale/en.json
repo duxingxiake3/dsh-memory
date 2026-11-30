@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory",
+    "description": "Remembers what you do across sessions and workspaces, then loads the right memory when a session starts. The Host half records each session's prompts, tools and files, asks the Harness default model for compact summaries in the background, and maintains a global user profile plus per-workspace daily and weekly recaps. The Memory page in the left sidebar leads with a cached AI summary synthesized across recent sessions, then shows the learned profile, yesterday's work and where it stands, the last seven days of each workspace, and session summaries behind expandable details, and lets you add or delete notes. The model also gets memory_recall, memory_profile and memory_note tools, and a per-agent memory snapshot is injected through the Harness runtime context, so the assistant starts each workspace session already knowing the user's preferences, difficulties and unfinished work. Memory is stored as plain JSON under DSH_HOME/memory and only updated after sessions settle. The bundle is enabled on installation; turn it off in Plugins to stop memory capture. Summarization calls the configured default model once per settled session (debounced) and once every few sessions for the profile; it falls back to deterministic summaries when no model is available. The plugin reads session history through the harness query service; it does not send memory anywhere except to the model provider you already use.",
+    "detail": "docs/DETAIL.md"
+  }
+}
